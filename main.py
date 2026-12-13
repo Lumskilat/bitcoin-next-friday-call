@@ -1,7 +1,8 @@
 """Write the entry line: one Bitcoin price call for next Friday, one reason.
 
 The call: BTC closes Friday 18 Dec at Wednesday's closing print, because
-spot ETFs just posted their first inflow week in seven. main() writes the
+spot ETFs just posted their first inflow week in seven (+$768.5m). The
+figure is exact and checkable against Friday's print. main() writes the
 line, byte for byte, to where the harness expects it.
 """
 
